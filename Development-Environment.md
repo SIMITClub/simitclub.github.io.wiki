@@ -1,12 +1,14 @@
+This section covers the setup required for working on the current iteration of the website.
+
 # Windows 10/11
 
 ![01_banner](https://github.com/SIMITClub/simitclub.github.io/assets/127940112/fedbabd9-be4f-42a0-877d-55476cb94e6e)
 
-This guide covers the setup required on Windows.
-
 There are two approaches you can take for setting up your environment:
+
 1. [Local Development:](https://github.com/SIMITClub/simitclub.github.io/wiki/Windows#local-development)
    Installations are performed directly on Windows.
+ 
 2. [Windows Subsystem for Linux:](https://github.com/SIMITClub/simitclub.github.io/wiki/Windows#windows-subsystem-for-linux)
    A Linux environment is set up for application dependencies.
 
@@ -23,7 +25,5 @@ Verify that that your system is up to date:
 Great, we can start working on our dev environment!
 
 ## Local Development
-
-
 
 ## Windows Subsystem for Linux
