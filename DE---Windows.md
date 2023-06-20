@@ -5,8 +5,10 @@
 This guide covers the setup required on Windows.
 
 There are two approaches you can take for setting up your environment:
-1. Local Development: Installations are performed directly on Windows.
-2. Windows Subsystem for Linux: A Linux environment is set up for application dependencies.
+1. [Local Development:](https://github.com/SIMITClub/simitclub.github.io/wiki/Windows#local-development)
+   Installations are performed directly on Windows.
+2. [Windows Subsystem for Linux:](https://github.com/SIMITClub/simitclub.github.io/wiki/Windows#windows-subsystem-for-linux)
+   A Linux environment is set up for application dependencies.
 
 ## Software Update
 
@@ -21,5 +23,7 @@ Verify that that your system is up to date:
 Great, we can start working on our dev environment!
 
 ## Local Development
+
+
 
 ## Windows Subsystem for Linux
