@@ -4,10 +4,10 @@ This section covers the setup required for working on the current iteration of t
 
 There are two approaches you can take for setting up your environment:
 
-1. [Local Development:](https://github.com/SIMITClub/simitclub.github.io/wiki/Windows#local-development)
+1. [Local Development:](https://github.com/SIMITClub/simitclub.github.io/wiki/Development-Environment#local-development)
    Installations are performed directly on Windows.
  
-2. [Windows Subsystem for Linux:](https://github.com/SIMITClub/simitclub.github.io/wiki/Windows#windows-subsystem-for-linux)
+2. [Windows Subsystem for Linux:](https://github.com/SIMITClub/simitclub.github.io/wiki/Development-Environment#windows-subsystem-for-linux)
    A Linux environment is set up for application dependencies.
 
 ## Software Update
