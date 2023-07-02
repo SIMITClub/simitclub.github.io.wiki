@@ -2,8 +2,6 @@ This section covers the setup required for working on the current iteration of t
 
 # Windows 10/11
 
-![01_banner](https://github.com/SIMITClub/simitclub.github.io/assets/127940112/fedbabd9-be4f-42a0-877d-55476cb94e6e)
-
 There are two approaches you can take for setting up your environment:
 
 1. [Local Development:](https://github.com/SIMITClub/simitclub.github.io/wiki/Windows#local-development)
@@ -25,5 +23,38 @@ Verify that that your system is up to date:
 Great, we can start working on our dev environment!
 
 ## Local Development
+
+### Git for Windows
+
+#### Download
+
+[Download the installer for Git for Windows.](https://github.com/git-for-windows/git/releases/latest)
+
+On the releases page, you should a see a drop down called **Assets**. The recommended file to download is as follows:
+
+```
+Git-VERSION_NUMBER-64-bit.exe
+```
+
+Where `VERSION_NUMBER` would be a number like `2.41.0` (as of 2 June, 2023).
+
+#### Install
+
+Start the `.exe` and select your options for the setup wizard:
+
+![04_install_gfw](https://github.com/SIMITClub/simitclub.github.io/assets/127940112/61e5cde2-c0a9-48d1-aa7e-33e93572ea35)
+
+When in doubt, go with the default options set.
+
+#### Post-Install
+
+Open the `Git Bash` command line, and set your name and email: 
+
+```sh
+git config --global user.name "John Doe"
+git config --global user.email "it@simitclub.github.io"
+```
+
+The convention is to use your real name for the `user.name` config.
 
 ## Windows Subsystem for Linux
