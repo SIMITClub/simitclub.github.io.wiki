@@ -22,7 +22,43 @@ Verify that that your system is up to date:
 
 Great, we can start working on our dev environment!
 
+<br />
+
 ## Local Development
+
+### NVM for Windows
+
+#### Download & Install
+
+[Download the installer for NVM for Windows.](https://github.com/coreybutler/nvm-windows/releases/latest)
+
+On the releases page, you should a see a drop down called **Assets**:
+
+![1](https://github.com/SIMITClub/simitclub.github.io/assets/127940112/728adc3e-4661-4feb-8210-f12a320f138a)
+
+Download `nvm-setup.exe` and run the file. The default options are sensible; click next until the setup is complete.
+
+#### Post-Install
+
+Run PowerShell as Administrator:
+
+![2](https://github.com/SIMITClub/simitclub.github.io/assets/127940112/9cdc4c93-bf1a-4226-934a-8b761ac9e6b0)
+
+Install the latest version of Node:
+
+![3](https://github.com/SIMITClub/simitclub.github.io/assets/127940112/281fc3b4-a97f-4acd-b251-42b8453a4950)
+
+The commands entered above are as follows:
+
+```powershell
+nvm ls
+nvm install latest
+nvm use # your_version_of_node
+nvm ls
+npm
+```
+
+<br />
 
 ### Git for Windows
 
@@ -44,7 +80,14 @@ Start the `.exe` and select your options for the setup wizard:
 
 ![04_install_gfw](https://github.com/SIMITClub/simitclub.github.io/assets/127940112/61e5cde2-c0a9-48d1-aa7e-33e93572ea35)
 
-When in doubt, go with the default options set.
+In the second screen (above):
+
+> * [x] Windows Explorer integratation
+>     * [x] Git Bash Here
+> * [x] Associate .sh files to be run with Bash
+> * [x] (NEW!) Add a Git Bash Profile to Windows Terminal
+
+Be sure to tick those options. Aside from that, go with the default options set when in doubt.
 
 #### Post-Install
 
@@ -56,5 +99,22 @@ git config --global user.email "it@simitclub.github.io"
 ```
 
 The convention is to use your real name for the `user.name` config.
+
+### Visual Studio Code
+
+#### Download
+
+Select the *System Installer* option from [the download page:](https://code.visualstudio.com/download)
+
+![04_vscode](https://github.com/SIMITClub/simitclub.github.io/assets/127940112/2c417e45-f1a8-426c-bd5c-46c4ee8a6018)
+
+The file `VSCodeSetup-x64-VERSION_NUMBER.exe` should download automatically.
+
+#### Install
+
+Go with the default options:
+
+![0](https://github.com/SIMITClub/simitclub.github.io/assets/127940112/14f334ef-15fa-47c9-8ac4-f63aff118819)
+
 
 ## Windows Subsystem for Linux
